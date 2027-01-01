@@ -1,0 +1,4 @@
+# Technical prompts
+
+- Use greg-video-lab to make a silent 13 s vertical explainer of a small pneumatic plunger. Fork the coil suspension starter. Cut a front window in the tube by building it from segments, add a sliding piston seal, and show how an expanding blue air chamber drives the rod against the spring. End on vent and return. Use an exploded beat only for the seal and end cap. No unverified pressures.
+- Make a 12 s mechanical iris study. Use the technical starter for the studio and labels. Replace the rod and coil with a housing ring and six identical thin curved blades on radial pivots. Link all pivots to one angle. Start straight on, open, tilt into a separated view of one blade and its pin, then return to show the aperture closing. Inspect for blade intersections and stray highlights.

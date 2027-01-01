@@ -1,0 +1,9 @@
+node_modules/
+renders/*
+!renders/.gitkeep
+.DS_Store
+*.partial.mp4
+.venv/
+.models/
+__pycache__/
+*.pyc

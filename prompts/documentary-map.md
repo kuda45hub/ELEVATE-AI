@@ -1,0 +1,4 @@
+# Map prompts
+
+- Use greg-video-lab to make a 14 second silent map of a library book going from the bindery to a neighborhood branch and a reader. Copy the parcel example under a new slug. Redraw the warehouse as a workshop, make the branch a portico with an open book sign, and draw a blue book as the moving marker. Change the actual road layout and realign the bridge. Show Bound, Shelved and Borrowed. Keep the town fictional.
+- Start from the documentary-map starter. Show a rescue launch going from a harbor to a lighthouse and back to a second dock in 16 seconds. Draw a different shoreline and a lit beacon. Curve the two routes around an island. Stop at the lighthouse. Keep the boat and the ink trail on exactly the same curve, with dark water, ivory labels and an orange line. No real-world coordinates or invented data.

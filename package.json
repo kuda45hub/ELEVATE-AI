@@ -1,0 +1,24 @@
+{
+  "name": "greg-video-lab",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic local motion design for OpenCode",
+  "engines": { "node": ">=22.14" },
+  "scripts": {
+    "choose": "node tools/choose.mjs",
+    "test:chooser": "node tests/chooser.e2e.mjs",
+    "sound": "node tools/sound.mjs",
+    "test:audio": "node tools/sound.mjs test",
+    "lab": "node tools/lab.mjs",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.3.1",
+    "@fontsource-variable/outfit": "5.3.1",
+    "@fontsource/dm-mono": "5.3.1",
+    "@fontsource/instrument-serif": "5.3.1",
+    "puppeteer-core": "24.36.1",
+    "three": "0.186.1"
+  }
+}

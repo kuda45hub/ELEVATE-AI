@@ -1,0 +1,48 @@
+{
+  "narration": {
+    "enabled": true,
+    "style": "educational",
+    "speed": 0.93,
+    "pronounce": { "Mercator": "Merkayter" },
+    "segments": [
+      { "start": 0.15, "text": "On some maps, Greenland looks almost as big as Africa.", "pause": 0.34 },
+      { "text": "But Africa is really about fourteen times bigger.", "pause": 0.38 },
+      { "text": "It's called the Mercator map.", "pause": 0.32 },
+      { "text": "It stretches the world so sailors can follow a straight compass line.", "pause": 0.32 },
+      { "text": "And the stretch grows near the poles.", "pause": 0.34 },
+      { "text": "Africa sits near the equator, so it barely grows.", "pause": 0.36 },
+      { "text": "Greenland sits far north, so it balloons.", "pause": 0.44 },
+      { "text": "The map gets direction right.", "pause": 0.32 },
+      { "text": "But for true size, look at a globe." }
+    ]
+  },
+  "music": {
+    "enabled": true,
+    "style": "cinematic_ambient",
+    "bpm": 84,
+    "intensity": 0.62,
+    "volumeDb": -21,
+    "seed": 37
+  },
+  "effects": [
+    { "event": "hook", "offset": -0.12, "preset": "soft_whoosh", "duration": 0.75, "brightness": 0.42, "pan": -0.05, "volumeDb": -19 },
+    { "event": "claim", "offset": -0.02, "preset": "paper_fold", "brightness": 0.55, "pan": -0.05, "volumeDb": -22 },
+    { "event": "reveal", "preset": "stamp", "pitch": -3, "pan": -0.05, "volumeDb": -14 },
+    { "event": "mercator", "offset": -0.28, "preset": "soft_whoosh", "duration": 0.8, "brightness": 0.35, "pan": 0.05, "volumeDb": -22 },
+    { "event": "route", "offset": -0.02, "preset": "map_pin", "brightness": 0.5, "pan": -0.15, "volumeDb": -18 },
+    { "event": "sail", "preset": "route_move", "until": "arrival", "brightness": 0.45, "pan": -0.1, "volumeDb": -25 },
+    { "event": "arrival", "preset": "confirmation", "pan": -0.15, "volumeDb": -20 },
+    { "event": "stretch", "offset": -0.28, "preset": "air", "duration": 1.0, "pan": 0.1, "volumeDb": -23 },
+    { "event": "stretch", "offset": 0.3, "preset": "soft_pulse", "pan": 0.3, "volumeDb": -22 },
+    { "event": "equator", "offset": -0.28, "preset": "air", "duration": 0.95, "pan": -0.05, "volumeDb": -23 },
+    { "event": "equator", "offset": 0.34, "preset": "map_pin", "pitch": 3, "brightness": 0.5, "pan": 0.35, "volumeDb": -21 },
+    { "event": "north", "offset": -0.25, "preset": "soft_whoosh", "duration": 0.8, "brightness": 0.35, "pan": 0.0, "volumeDb": -23 },
+    { "event": "north", "offset": 0.82, "preset": "soft_pulse", "duration": 1.1, "pan": -0.25, "volumeDb": -21 },
+    { "event": "compass", "offset": -0.28, "preset": "soft_whoosh", "duration": 0.8, "brightness": 0.3, "pan": 0.05, "volumeDb": -23 },
+    { "event": "compass", "offset": 0.42, "preset": "magnetic_snap", "pan": -0.22, "volumeDb": -19 },
+    { "event": "flip", "offset": 0.02, "preset": "transition_sweep", "duration": 0.9, "brightness": 0.4, "pan": 0.05, "volumeDb": -21 },
+    { "event": "globe", "offset": 0.02, "preset": "map_pin", "pitch": 4, "brightness": 0.5, "pan": 0.35, "volumeDb": -20 },
+    { "event": "verdict", "offset": -0.03, "preset": "sub_impact", "pitch": 1, "pan": 0.0, "volumeDb": -18 },
+    { "event": "verdict", "offset": 0.02, "preset": "confirmation", "pan": 0.1, "volumeDb": -22 }
+  ]
+}

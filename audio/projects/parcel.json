@@ -1,0 +1,21 @@
+{
+  "narration": {
+    "style":"documentary",
+    "segments":[
+      {"start":0.24,"text":"A parcel leaves the warehouse."},
+      {"start":3.46,"text":"Its first stop is a distribution hub."},
+      {"event":"stop_1","offset":0.59,"text":"Here, it's sorted by destination."},
+      {"event":"depart_2","offset":2.04,"text":"Now for the last mile, right to your door."}
+    ]
+  },
+  "music":{"style":"playful_educational","bpm":104,"intensity":0.61,"volumeDb":-17,"seed":17},
+  "effects":[
+    {"event":"origin","preset":"paper_fold","volumeDb":-15},
+    {"event":"depart_1","preset":"route_move","duration":4.1,"volumeDb":-27},
+    {"event":"stop_1","preset":"map_pin","pan":0.27,"volumeDb":-12},
+    {"event":"stop_1","offset":0.38,"preset":"stamp","volumeDb":-16},
+    {"event":"depart_2","preset":"route_move","duration":4.15,"volumeDb":-27,"pitch":-2,"pan":-0.19},
+    {"event":"arrival","preset":"parcel_drop","volumeDb":-13},
+    {"event":"arrival","offset":0.16,"preset":"confirmation","volumeDb":-15}
+  ]
+}

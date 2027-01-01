@@ -1,0 +1,22 @@
+{
+  "narration":{"style":"energetic","speed":1.01,"segments":[
+    {"start":0.08,"text":"Drop these together."},
+    {"event":"drop","offset":0.14,"text":"Watch the tennis ball."},
+    {"event":"impact","offset":-0.23,"text":"The basketball bounces back up."},
+    {"start":6.65,"text":"The little ball is still falling."},
+    {"event":"transfer","offset":0.3,"text":"So the big ball hits it from below."},
+    {"event":"replay","text":"Watch this."},
+    {"event":"bounce","offset":0.25,"text":"See how high it goes?"}
+  ]},
+  "music":{"style":"futuristic_technology","bpm":115,"volumeDb":-16,"seed":26},
+  "effects":[
+    {"event":"drop","preset":"soft_whoosh","duration":1.85,"volumeDb":-19},
+    {"event":"impact","preset":"rubber_bounce","duration":0.97,"pitch":-5,"volumeDb":-8},
+    {"event":"transfer","preset":"felt_tap","pitch":-3,"volumeDb":-8},
+    {"event":"launch","preset":"wind_lift","duration":1.08,"volumeDb":-23},
+    {"event":"replay","preset":"shutter","volumeDb":-17},
+    {"event":"bounce","preset":"rubber_bounce","volumeDb":-8},
+    {"event":"bounce","offset":0.072,"preset":"felt_tap","volumeDb":-9},
+    {"event":"bounce","offset":0.13,"preset":"wind_lift","duration":1.16,"volumeDb":-23}
+  ]
+}

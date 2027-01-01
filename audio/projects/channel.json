@@ -1,0 +1,24 @@
+{
+ "narration":{"style":"energetic","voice":"af_bella","speed":1.02,"segments":[
+   {"start":0.05,"text":"How does a train cross the sea?"},
+   {"event":"icons","offset":-0.2,"text":"No plane, no ferry, no bridge."},
+   {"event":"pin","offset":-0.26,"text":"On the way from London to Paris, your train goes into the Channel Tunnel."},
+   {"start":10.98,"text":"For almost thirty-eight kilometers, you're under the sea."},
+   {"start":15.19,"text":"When you come out, you're in France."}
+ ]},
+ "music":{"style":"documentary_tension","bpm":106,"volumeDb":-17,"intensity":0.64,"seed":111},
+ "effects":[
+   {"start":0.16,"preset":"soft_pulse","volumeDb":-17},
+   {"event":"pullback","preset":"hard_whoosh","volumeDb":-14,"duration":0.89},
+   {"event":"icons","preset":"interface_click","volumeDb":-14,"pan":-0.32},
+   {"event":"icons","offset":0.56,"preset":"interface_click","pitch":2,"volumeDb":-14},
+   {"event":"icons","offset":1.18,"preset":"interface_click","pitch":5,"volumeDb":-15,"pan":0.32},
+   {"event":"zoom","preset":"transition_sweep","volumeDb":-16,"duration":1.02},
+   {"event":"pin","preset":"map_pin","volumeDb":-16},
+   {"event":"route","preset":"route_move","volumeDb":-23,"until":"entrance"},
+   {"event":"entrance","preset":"air","volumeDb":-15,"until":"exit"},
+   {"event":"measure","preset":"metal_tick","volumeDb":-21},
+   {"event":"exit","preset":"silk_sweep","offset":0.39,"volumeDb":-24},
+   {"event":"arrival","preset":"confirmation","volumeDb":-20}
+ ]
+}

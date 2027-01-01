@@ -1,0 +1,1073 @@
+{
+  "narration": {
+    "style": "energetic",
+    "speed": 1.08,
+    "segments": [
+      {
+        "start": 0.15,
+        "text": "Ever wondered what actually makes this clicking sound when you ride a bike?",
+        "pause": 0.2
+      },
+      {
+        "start": 5.05,
+        "text": "You stop pedaling, but the wheel keeps spinning.",
+        "pause": 0.2
+      },
+      {
+        "start": 8,
+        "text": "Let's look inside the rear hub.",
+        "pause": 0.2
+      },
+      {
+        "start": 10.2,
+        "text": "It's a ratchet with spring-loaded metal teeth.",
+        "pause": 0.2
+      },
+      {
+        "start": 12.9,
+        "text": "A tooth pushes the metal pawl down.",
+        "pause": 0.2
+      },
+      {
+        "start": 15.2,
+        "text": "It slides over, then snaps into the next gap.",
+        "pause": 0.2
+      },
+      {
+        "start": 18.4,
+        "text": "That snap is the click.",
+        "pause": 0.2
+      },
+      {
+        "start": 20.3,
+        "text": "Pedal again, and the teeth lock and drive the wheel.",
+        "pause": 0.05
+      },
+      {
+        "start": 23.05,
+        "text": "Coast, it clicks. Pedal, it locks.",
+        "pause": 0.02
+      }
+    ]
+  },
+  "music": {
+    "style": "playful_educational",
+    "bpm": 108,
+    "volumeDb": -12,
+    "seed": 23,
+    "intensity": 0.58,
+    "fadeIn": 0.15,
+    "fadeOut": 0.45
+  },
+  "effects": [
+    {
+      "start": 0.02,
+      "preset": "soft_whoosh",
+      "duration": 0.72,
+      "volumeDb": -25,
+      "intensity": 0.6
+    },
+    {
+      "event": "coastStart",
+      "preset": "key_up",
+      "duration": 0.09,
+      "pitch": -5,
+      "volumeDb": -20,
+      "intensity": 0.7,
+      "pan": -0.1
+    },
+    {
+      "event": "coastStart",
+      "offset": 0.16,
+      "preset": "soft_whoosh",
+      "duration": 0.8,
+      "pitch": -2,
+      "volumeDb": -25,
+      "intensity": 0.6
+    },
+    {
+      "event": "tick_000",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_001",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_002",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_003",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_004",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_005",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_006",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_007",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_008",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_009",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_010",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_011",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_012",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_013",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_014",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_015",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_016",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_017",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_018",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_019",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_020",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_021",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_022",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_023",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_024",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_025",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_026",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_027",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_028",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_029",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_030",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_031",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_032",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_033",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_034",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_035",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_036",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_037",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_038",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_039",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_040",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_041",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_042",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_043",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_044",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_045",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_046",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_047",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_048",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_049",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_050",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_051",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_052",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_053",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "tick_054",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -3,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -17.5,
+      "pan": -0.15
+    },
+    {
+      "event": "tick_055",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -19.5,
+      "pan": 0.14
+    },
+    {
+      "event": "zoomStart",
+      "preset": "wind_lift",
+      "duration": 1.36,
+      "pitch": -1,
+      "volumeDb": -20,
+      "intensity": 0.72
+    },
+    {
+      "event": "zoomStart",
+      "offset": 0.6,
+      "preset": "cinematic_riser",
+      "duration": 1.5,
+      "volumeDb": -21,
+      "intensity": 0.75,
+      "until": "hubReveal"
+    },
+    {
+      "event": "zoomStart",
+      "offset": 1.37,
+      "preset": "silk_sweep",
+      "duration": 1.1,
+      "volumeDb": -22,
+      "intensity": 0.65
+    },
+    {
+      "event": "hubReveal",
+      "preset": "soft_pulse",
+      "duration": 0.65,
+      "pitch": -4,
+      "volumeDb": -15,
+      "intensity": 0.8
+    },
+    {
+      "event": "hubReveal",
+      "preset": "interface_click",
+      "pitch": -3,
+      "volumeDb": -20,
+      "intensity": 0.6
+    },
+    {
+      "start": 10.14,
+      "preset": "interface_click",
+      "pitch": -1,
+      "volumeDb": -25,
+      "intensity": 0.55,
+      "pan": -0.4
+    },
+    {
+      "start": 10.24,
+      "preset": "interface_click",
+      "pitch": 1,
+      "volumeDb": -25,
+      "intensity": 0.55,
+      "pan": 0.4
+    },
+    {
+      "start": 12.24,
+      "preset": "silk_sweep",
+      "duration": 0.86,
+      "pitch": -3,
+      "volumeDb": -22,
+      "intensity": 0.62
+    },
+    {
+      "start": 13.25,
+      "preset": "spring_compress",
+      "duration": 1.18,
+      "pitch": -1,
+      "volumeDb": -20,
+      "intensity": 0.72,
+      "brightness": 0.55,
+      "pan": 0.16
+    },
+    {
+      "start": 15.38,
+      "preset": "spring_compress",
+      "duration": 1.05,
+      "pitch": 0,
+      "volumeDb": -21,
+      "intensity": 0.72,
+      "brightness": 0.55,
+      "pan": 0.16
+    },
+    {
+      "start": 17.4,
+      "preset": "spring_compress",
+      "duration": 0.95,
+      "pitch": 0,
+      "volumeDb": -21,
+      "intensity": 0.72,
+      "brightness": 0.55,
+      "pan": 0.16
+    },
+    {
+      "event": "snap_1",
+      "preset": "mechanical_click",
+      "duration": 0.3,
+      "pitch": -4,
+      "volumeDb": -11.5,
+      "intensity": 0.92,
+      "brightness": 0.55
+    },
+    {
+      "event": "snap_1",
+      "preset": "metal_tick",
+      "duration": 0.2,
+      "pitch": -3,
+      "volumeDb": -12,
+      "intensity": 0.92,
+      "brightness": 0.65,
+      "pan": 0.08
+    },
+    {
+      "event": "snap_1",
+      "offset": 0.018,
+      "preset": "spring_return",
+      "duration": 0.34,
+      "pitch": 2,
+      "volumeDb": -20,
+      "intensity": 0.66,
+      "pan": 0.12
+    },
+    {
+      "event": "snap_2",
+      "preset": "mechanical_click",
+      "duration": 0.3,
+      "pitch": -3,
+      "volumeDb": -11.5,
+      "intensity": 0.92,
+      "brightness": 0.55
+    },
+    {
+      "event": "snap_2",
+      "preset": "metal_tick",
+      "duration": 0.2,
+      "pitch": -2,
+      "volumeDb": -12,
+      "intensity": 0.92,
+      "brightness": 0.65,
+      "pan": 0.08
+    },
+    {
+      "event": "snap_2",
+      "offset": 0.018,
+      "preset": "spring_return",
+      "duration": 0.34,
+      "pitch": 3,
+      "volumeDb": -20,
+      "intensity": 0.66,
+      "pan": 0.12
+    },
+    {
+      "event": "snap_3",
+      "preset": "mechanical_click",
+      "duration": 0.3,
+      "pitch": -4,
+      "volumeDb": -8.2,
+      "intensity": 0.96,
+      "brightness": 0.55
+    },
+    {
+      "event": "snap_3",
+      "preset": "metal_tick",
+      "duration": 0.2,
+      "pitch": -4,
+      "volumeDb": -9.5,
+      "intensity": 0.96,
+      "brightness": 0.65,
+      "pan": 0.08
+    },
+    {
+      "event": "snap_3",
+      "offset": 0.018,
+      "preset": "spring_return",
+      "duration": 0.4,
+      "pitch": 2,
+      "volumeDb": -19,
+      "intensity": 0.66,
+      "pan": 0.12
+    },
+    {
+      "event": "snap_3",
+      "preset": "sub_impact",
+      "duration": 0.65,
+      "pitch": -5,
+      "volumeDb": -17,
+      "intensity": 0.82
+    },
+    {
+      "event": "pedalAgain",
+      "preset": "mechanical_slide",
+      "duration": 0.32,
+      "pitch": -4,
+      "volumeDb": -21,
+      "intensity": 0.72,
+      "brightness": 0.46,
+      "pan": -0.08
+    },
+    {
+      "event": "lock",
+      "preset": "case_clack",
+      "duration": 0.22,
+      "pitch": -2,
+      "volumeDb": -15,
+      "intensity": 0.9
+    },
+    {
+      "event": "lock",
+      "preset": "metal_tick",
+      "duration": 0.2,
+      "pitch": -7,
+      "volumeDb": -14.5,
+      "intensity": 0.9,
+      "brightness": 0.6,
+      "pan": -0.05
+    },
+    {
+      "event": "lock",
+      "offset": 0.1,
+      "preset": "wind_lift",
+      "duration": 0.95,
+      "pitch": -2,
+      "volumeDb": -22,
+      "intensity": 0.66
+    },
+    {
+      "event": "backToBike",
+      "offset": -0.19,
+      "preset": "hard_whoosh",
+      "duration": 0.46,
+      "volumeDb": -17,
+      "intensity": 0.8,
+      "pan": 0.08
+    },
+    {
+      "event": "backToBike",
+      "preset": "soft_pulse",
+      "duration": 0.5,
+      "pitch": -6,
+      "volumeDb": -20,
+      "intensity": 0.7
+    },
+    {
+      "event": "coastAgain",
+      "preset": "key_up",
+      "duration": 0.085,
+      "pitch": -5,
+      "volumeDb": -21,
+      "intensity": 0.66,
+      "pan": -0.08
+    },
+    {
+      "event": "coastAgain",
+      "offset": 0.16,
+      "preset": "interface_click",
+      "pitch": -2,
+      "volumeDb": -18,
+      "intensity": 0.68
+    },
+    {
+      "event": "tick_056",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -18.5,
+      "pan": -0.13
+    },
+    {
+      "event": "tick_057",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -1,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -20,
+      "pan": 0.12
+    },
+    {
+      "event": "tick_058",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -18.5,
+      "pan": -0.13
+    },
+    {
+      "event": "tick_059",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -1,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -20,
+      "pan": 0.12
+    },
+    {
+      "event": "tick_060",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -18.5,
+      "pan": -0.13
+    },
+    {
+      "event": "tick_061",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -1,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -20,
+      "pan": 0.12
+    },
+    {
+      "event": "tick_062",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -18.5,
+      "pan": -0.13
+    },
+    {
+      "event": "tick_063",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -1,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -20,
+      "pan": 0.12
+    },
+    {
+      "event": "tick_064",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -18.5,
+      "pan": -0.13
+    },
+    {
+      "event": "tick_065",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -1,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -20,
+      "pan": 0.12
+    },
+    {
+      "event": "tick_066",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -18.5,
+      "pan": -0.13
+    },
+    {
+      "event": "tick_067",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -1,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -20,
+      "pan": 0.12
+    },
+    {
+      "event": "tick_068",
+      "preset": "metal_tick",
+      "duration": 0.11,
+      "pitch": -2,
+      "brightness": 0.62,
+      "intensity": 0.82,
+      "volumeDb": -18.5,
+      "pan": -0.13
+    },
+    {
+      "event": "pedalAgain2",
+      "preset": "key_up",
+      "duration": 0.09,
+      "pitch": -1,
+      "volumeDb": -18,
+      "intensity": 0.72
+    },
+    {
+      "event": "pedalAgain2",
+      "offset": 0.11,
+      "preset": "interface_click",
+      "pitch": 3,
+      "volumeDb": -16,
+      "intensity": 0.75
+    },
+    {
+      "event": "pedalAgain2",
+      "offset": 0.12,
+      "preset": "confirmation",
+      "duration": 0.58,
+      "pitch": 2,
+      "volumeDb": -20,
+      "intensity": 0.7
+    },
+    {
+      "event": "pedalAgain2",
+      "offset": 0.08,
+      "preset": "wind_lift",
+      "duration": 0.86,
+      "pitch": 1,
+      "volumeDb": -23,
+      "intensity": 0.62
+    }
+  ]
+}

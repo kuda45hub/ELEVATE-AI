@@ -1,0 +1,25 @@
+{
+  "narration": {
+    "style": "educational",
+    "segments": [
+      {"start": 0.18, "text": "What's inside a key?"},
+      {"event": "exploded_view", "offset": 0.64, "text": "Beneath the cap, a spring supports the stem."},
+      {"start": 5.86, "text": "Press down, and the spring compresses."},
+      {"event": "switch_pressed", "offset": 0.07, "text": "Two contacts close the circuit."},
+      {"event": "release", "offset": 0.34, "text": "Let go, and the spring lifts the stem."}
+    ]
+  },
+  "music": {"style":"futuristic_technology", "bpm":86, "volumeDb":-19, "seed":39, "intensity":0.34},
+  "effects": [
+    {"start":0.035,"preset":"keyboard_click","volumeDb":-10},
+    {"event":"exploded_view","preset":"soft_whoosh","duration":1.55,"volumeDb":-16},
+    {"event":"separated","preset":"metal_tick","volumeDb":-21,"pan":0.22},
+    {"event":"reassemble","preset":"mechanical_slide","duration":1.57,"volumeDb":-18},
+    {"event":"assembled","preset":"mechanical_click","volumeDb":-13},
+    {"event":"press","preset":"spring_compress","duration":1.55,"volumeDb":-16},
+    {"event":"switch_pressed","preset":"keyboard_click","volumeDb":-6},
+    {"event":"switch_pressed","preset":"contact_arc","volumeDb":-17,"pan":0.16},
+    {"event":"release","preset":"spring_return","duration":1.02,"volumeDb":-16},
+    {"event":"returned","preset":"key_up","volumeDb":-12}
+  ]
+}

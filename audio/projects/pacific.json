@@ -1,0 +1,18 @@
+{
+  "narration":{"style":"energetic","voice":"af_heart","speed":1.03,"segments":[
+    {"start":0.12,"text":"Why does this plane fly so far north?"},
+    {"start":3.02,"text":"On a flat map, that looks like the long way."},
+    {"event":"spin","offset":0.15,"text":"Now look at the globe."},
+    {"start":8.93,"text":"That curve is the shortest way between these cities."},
+    {"event":"arrival","offset":0.18,"text":"Going straight on the map takes longer."}
+  ]},
+  "music":{"style":"documentary_tension","volumeDb":-17,"bpm":91,"seed":12},
+  "effects":[
+    {"event":"pin","preset":"map_pin","pan":0.3,"volumeDb":-15},
+    {"event":"route","preset":"air","duration":1.74,"volumeDb":-16},
+    {"event":"compare","preset":"interface_click","volumeDb":-15},
+    {"event":"spin","preset":"transition_sweep","duration":1.09,"volumeDb":-14},
+    {"event":"zoom","preset":"silk_sweep","duration":1.68,"volumeDb":-20},
+    {"event":"arrival","preset":"confirmation","volumeDb":-16}
+  ]
+}

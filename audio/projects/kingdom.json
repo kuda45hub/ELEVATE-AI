@@ -1,0 +1,19 @@
+{
+  "narration":{"style":"educational","pronounce":{"Lesotho":"Le soo too"},"segments":[
+    {"start":0.08,"text":"What country has only one neighbor?"},
+    {"event":"reveal","offset":-0.22,"text":"Look here."},
+    {"start":3.87,"text":"This is Lesotho."},
+    {"event":"border","text":"South Africa wraps all the way around it."},
+    {"start":8.32,"text":"Now look at the height of its lowest point."},
+    {"start":11.93,"text":"That’s over a kilometer above sea level."}
+  ]},
+  "music":{"style":"cinematic_ambient","volumeDb":-19,"bpm":80,"intensity":0.7,"seed":12},
+  "effects":[
+    {"event":"zoom","preset":"air","volumeDb":-15},
+    {"event":"reveal","preset":"map_pin","volumeDb":-15},
+    {"event":"border","preset":"soft_whoosh","volumeDb":-17},
+    {"event":"summit","preset":"wind_lift","volumeDb":-20},
+    {"event":"fact","preset":"felt_tap","volumeDb":-14},
+    {"event":"return","preset":"reverse_swell","volumeDb":-19}
+  ]
+}

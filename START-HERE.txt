@@ -1,0 +1,59 @@
+GREG VIDEO LAB
+Make your first Short in OpenCode
+
+1. Watch the examples
+
+   Unzip the download first. Open STYLES.html in your browser.
+   Click a picture to play a clip. The first three styles have a Next button.
+   You can watch all ten examples before installing anything.
+
+2. Open the project
+
+   In OpenCode, open the entire greg-video-lab folder containing this file,
+   package.json and STYLES.html. Keep the hidden .opencode folder in place.
+   Select DeepSeek Flash or another coding model you have access to.
+
+3. Give it a topic
+
+   Paste this into a new OpenCode chat. Change the topic to make it yours.
+
+   Use the greg-video-lab skill. Make a 15-second vertical Short about why
+   a tape measure rolls itself back up. Show the spring inside it.
+   Let me choose the visual style, captions and audio before you start.
+   Use plain English. Make a new project and keep the demos intact.
+   Check the setup, render a test, then export a 1080x1920 MP4.
+   Tell me where the finished file is.
+
+   Choose a style, decide on captions, then choose narration, sound effects
+   and music in any combination. Uncheck all three for silence. Click
+   "Use in OpenCode". If you opened STYLES.html yourself, use
+   "Copy selection" and paste the result into the same chat.
+
+4. Set up rendering once
+
+   You need Node.js 22.14 or newer with npm, Chrome or Chromium with WebGL 2,
+   and FFmpeg with ffprobe and libx264. In a terminal in this folder, run
+
+   npm ci --ignore-scripts --no-audit --no-fund
+   npm run lab -- doctor
+
+   Sound also needs Python 3.11 through 3.14 with pip and venv.
+   For narration, music and effects run
+
+   npm run sound -- setup --voice
+
+   For just music and effects run
+
+   npm run sound -- setup
+
+   Setup downloads packages and, for narration, about 354 MB of model files.
+   Once installed, the renderer and sound tools work locally. Access to
+   your coding model is separate.
+
+5. Find the finished film
+
+   Look in renders for the MP4. At 1080p, the file ending in -1080.mp4
+   is silent. For narration open the one ending in -narrated.mp4.
+
+Open README.md for installation and troubleshooting, AUDIO.md for voices
+and mixing, and the prompts folder for more ideas.

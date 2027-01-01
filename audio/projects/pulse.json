@@ -1,0 +1,24 @@
+{
+  "narration": {
+    "style": "commercial",
+    "pronounce":{"ARC 01":"Ark zero one"},
+    "segments": [
+      {"event":"orbit","offset":0.49,"text":"Lose the wires."},
+      {"event":"lid_shut","offset":0.08,"text":"Pulse. ARC 01."}
+    ]
+  },
+  "music":{"style":"minimal_luxury","bpm":96,"volumeDb":-13,"seed":21,"intensity":0.75,"fadeOut":0.68},
+  "effects":[
+    {"event":"light","preset":"cinematic_riser","duration":1.54,"volumeDb":-11},
+    {"event":"reveal","preset":"sub_impact","volumeDb":-7},
+    {"event":"reveal","preset":"silk_sweep","duration":1.61,"volumeDb":-16},
+    {"event":"wipe","preset":"hard_whoosh","duration":0.69,"volumeDb":-11,"pan":-0.12},
+    {"event":"orbit","preset":"electronic_texture","duration":2.42,"volumeDb":-20},
+    {"event":"case_rise","preset":"reverse_swell","volumeDb":-14,"duration":1.89},
+    {"event":"left_snap","preset":"magnetic_snap","pan":-0.5,"volumeDb":-9},
+    {"event":"right_snap","preset":"magnetic_snap","pitch":2,"pan":0.5,"volumeDb":-9},
+    {"event":"close","preset":"hinge","duration":1.24,"volumeDb":-16},
+    {"event":"lid_shut","preset":"case_clack","volumeDb":-7},
+    {"event":"lid_shut","preset":"soft_pulse","pitch":-4,"duration":1.89,"volumeDb":-12}
+  ]
+}

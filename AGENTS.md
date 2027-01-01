@@ -1,0 +1,2 @@
+# Greg Video Lab
+For creating or editing videos, load the project skill `greg-video-lab` before choosing a template. For each new brief, show the local visual chooser (`npm run choose`) for any undecided style, captions or sound. Always let the person decide on captions. Wait for an answer. Keep known choices, including silence. Troubleshooting, playing an example and continuing an edit do not require a new intake. Work in this folder. Never send a script or recording to an external generator.

@@ -1,0 +1,2 @@
+kokoro-onnx==0.7.0
+espeakng-loader==0.2.4

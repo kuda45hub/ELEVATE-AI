@@ -1,3 +1,4 @@
+
 node_modules/
 renders/*
 !renders/.gitkeep
@@ -7,3 +8,21 @@ renders/*
 .models/
 __pycache__/
 *.pyc
+# Secrets — never commit
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Temp files from media workers
+*.ogg
+*.mp3
+*_compressed.jpg
